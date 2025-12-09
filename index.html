@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfect Diamond Flowchart</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            padding: 20px;
+        }
+        
+        .flowchart {
+            max-width: 600px;
+            margin: auto;
+        }
+        
+        .box,
+        .terminator {
+            background: white;
+            border: 2px solid #333;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 25px auto;
+            text-align: center;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .terminator {
+            background: #e8ffe8;
+            border-radius: 30px;
+        }
+        
+        .diamond {
+            width: 160px;
+            height: 160px;
+            margin: 40px auto;
+            position: relative;
+            transform: rotate(45deg);
+            background: #fffbe6;
+            border: 2px solid #333;
+        }
+        
+        .diamond span {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            width: 120px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .arrow {
+            width: 2px;
+            height: 40px;
+            background: #333;
+            margin: auto;
+            position: relative;
+        }
+        
+        .arrow::after {
+            content: "";
+            width: 10px;
+            height: 10px;
+            background: #333;
+            position: absolute;
+            bottom: -10px;
+            left: -4px;
+            clip-path: polygon(50% 100%, 0 0, 100% 0);
+        }
+        
+        .arrow-text {
+            text-align: center;
+            margin-top: -10px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 500px) {
+            .diamond {
+                width: 130px;
+                height: 130px;
+            }
+            .diamond span {
+                width: 100px;
+            }
+            .box,
+            .terminator {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="flowchart">
+
+        <div class="terminator">Start</div>
+        <div class="arrow"></div>
+
+        <div class="box">Тапсырысты қабылдау</div>
+        <div class="arrow"></div>
+
+        <div class="diamond">
+            <span>Тапсырыс толық па?</span>
+        </div>
+
+        <div class="arrow-text">Иә</div>
+        <div class="arrow"></div>
+
+        <div class="box">Тапсырысты жүйеге енгізу</div>
+        <div class="arrow"></div>
+
+        <div class="diamond">
+            <span>Қоймада тауар бар ма?</span>
+        </div>
+
+        <div class="arrow-text">Иә</div>
+        <div class="arrow"></div>
+
+        <div class="box">Тапсырысты жинақтау</div>
+        <div class="arrow"></div>
+
+        <div class="box">Қаптау және дайындық</div>
+        <div class="arrow"></div>
+
+        <div class="box">Жеткізу қызметіне тапсыру</div>
+        <div class="arrow"></div>
+
+        <div class="terminator">End</div>
+
+    </div>
+
+</body>
+
+</html>
